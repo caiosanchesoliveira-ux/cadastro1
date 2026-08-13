@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Supermercado+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+   --fundo-cinema:  #0b0b0d; /* escuro estilo cinema */
+
+    --fundo-card: #1e1e24; /*Cinza escuro geek */
+
+    --amarelo-starwars: #ffe81f; /* laranja padrão de quadrinhos */
+
+    --brilho: #FF0000; /* para mudar de cor  */
+    
+}
+
+body{
+    background-image: url("espaço3.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    color: var(--amarelo-starwars);
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    padding: 20px; 
+    text-align: center;
+    z-index: 100;
+    opacity: 1;
+}
+
+.link{
+    color: var(--amarelo-starwars);
+    text-decoration: none;
+    font-family: 'Supermercado One';
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+
+    transition: .3s;
+}
+
+.link:hover{
+    color: var(--brilho)
+}
+
+.div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+    height: calc( 100vh - 74px);
+
+    font-family: 'Supermercado One';
+    
+}
+
+
+

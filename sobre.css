@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+   --fundo-cinema:  #0b0b0d; /* escuro estilo cinema */
+
+    --cinza-escuro: #1e1e24; /*Cinza escuro geek */
+
+    --amarelo-starwars: #ffe81f;
+
+    --brilho: #01afff; /* para mudar de cor  */
+    
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    background-image: url("espaço3.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;         
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    padding: 20px; 
+    text-align: center;
+    z-index: 100;
+    opacity: 1;
+}
+
+.link{
+    color: var(--amarelo-starwars);
+    text-decoration: none;
+    font-family: "Black ops one";
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    transition: .3s;
+}
+
+.link:hover{
+    color: var(--brilho)
+}
+
+.div{
+    padding: 2rem;
+    font-family: "Black ops one";
+    color: var(--amarelo-starwars);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex: 1;    
+}
+
+
